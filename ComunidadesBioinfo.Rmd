@@ -173,13 +173,98 @@ Investigadora Posdoctoral en el Laboratorio Internacional de Investigación sobr
 ]
 
 .right-col[
+```{r, echo=FALSE, out.width='60%', fig.align='center'}
+knitr::include_graphics("figures/ViernesBioinfo_logo.png")
+```
+
+Coordinadora y fundadora de los *VieRnes de Bioinformática en el LIIGH*
+]
+
+---
 
 ### `r fontawesome::fa("circle-nodes", fill = "#181818")` Formación académica
 
-- Doctorado en Biotecnología de Plantas, [Cinvestav, Langebio](https://twitter.com/uga_langebio),  [`r fontawesome::fa("link")` Dra Selene Fernandez-Valverde](https://twitter.com/SelFdz)
-- Maestría en Biotecnología de Plantas, [Cinvestav, Unidad Irapuato](https://twitter.com/CinvestavIra)
-- Ing. en Biotecnología, [UPSIN](https://www.facebook.com/UPSINSINALOA)
+.left-col[
 
+- Ing. en Biotecnología, [Universidad Politécnica de Sinaloa, UPSIN](https://www.facebook.com/UPSINSINALOA)
+- 2 veranos con el programas Delfín.
+- 3 prácticas profesionales.
+
+```{r, echo=FALSE, out.width='100%', fig.align='center'}
+knitr::include_graphics("figures/upsin.png")
+```
+]
+
+.center-col[
+- **Acuaponía como un sistema sustentable en la producción de algas y camarones**
+  + Disminución en el impacto ambiental
+  + Sistema sustentable 
+  + Compuestos bioactivos de extractos de algas (actividad anticancerígena)
+  
+```{r, echo=FALSE, out.width='100%', fig.align='center'}
+knitr::include_graphics("figures/facimar.png")
+```
+]
+
+.right-col[
+- **Caracterización de las propiedades proteolíticas del extracto crudo del fruto de aguama (*Bromelia pinguin L*)**
+- Mediciones enzimáticas.
+- Se generaron 2 artículos. 
+
+```{r, echo=FALSE, out.width='60%', fig.align='center'}
+knitr::include_graphics("figures/aguama.png")
+```
+]
+
+---
+
+## `r fontawesome::fa("address-card", fill = "#181818")` Prácticas profesionales
+
+Las estadías profesionales definieron mi orientación en el futuro
+
+.pull-left[
+- **Centro de Investigación en Alimentación y Desarrollo (CIAD)**
+- Lab. Reproducción animal y cultivo de microalgas
+
+```{r, echo=FALSE, out.width='60%', fig.align='center'}
+knitr::include_graphics("figures/diversidad.png")
+```
+]
+
+.pull-right[
+- **Cinvestav, Unidad Irapuato**
+- Lab. Cromatina y epigenética
+- Relación simbiótica.
+- Costo-beneficio.
+- Maestría en el mismo laboratorio.
+
+```{r, echo=FALSE, out.width='60%', fig.align='center'}
+knitr::include_graphics("figures/frijol.png")
+```
+]
+
+---
+
+### `r fontawesome::fa("circle-nodes", fill = "#181818")` Formación académica
+
+.pull-left[
+Maestría en Biotecnología de Plantas, [Cinvestav, Unidad Irapuato](https://twitter.com/CinvestavIra)
+
+```{r, echo=FALSE, out.width='60%', fig.align='center'}
+knitr::include_graphics("figures/EveDoctorado.jpg")
+```
+
+Lab. Cromatina y epigenética
+]
+
+.pull-right[
+Doctorado en Biotecnología de Plantas, [Cinvestav, Langebio](https://twitter.com/uga_langebio),  [`r fontawesome::fa("link")` Dra Selene Fernandez-Valverde](https://twitter.com/SelFdz)
+
+```{r, echo=FALSE, out.width='100%', fig.align='center'}
+knitr::include_graphics("figures/doctorado.png")
+```
+
+Lab. Regulación genética del RNA (RegRNA Lab)
 ]
 
 ---
@@ -230,24 +315,6 @@ Uno de sus objetivos es: **Aumentar el entendimiento de la salud y la enfermedad
 .left[.footnote[.black[
 NIH: National Human Genome Research Institute
 ]]]
-
----
-
-## La bioinformática dentro de la genómica 👾
-
-1) **Calidad de los datos**. Paso **FUNDAMENTAL**. Incluye la manipulación y limpieza de los datos. 
-
-2) **Análisis estadístico**
-
-> EJEMPLO: Significancia estadística, relevancia biológica, modelos estadísticos acorde al problema.
-
-3) **Generar interpretaciones de los experimentos**. Conocer el método empleado y los archivos de salida.
-
-> EJEMPLOS: Con los datos de RNA-Seq estaremos analizando expresión de los genes. Con datos de GWAS estaremos buscando variantes genéticas.
-
-4) **Bioinformática predictiva**
-
-> EJEMPLO: Predicciones de funciones, elementos genómicos, redes de co-expresión, etc.
 
 ---
 
